@@ -1,0 +1,5 @@
+{
+  "name": "Canvas Auto-Organizer",
+  "description": "An intelligent tool for professors to automatically generate a structured Canvas course from a syllabus. Upload your syllabus, and the app will parse it to create organized modules, assignments, and schedules, which you can preview and edit before applying to your course.",
+  "requestFramePermissions": []
+}
